@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>مخطط المهمة - Mission Planner AR</title>
+    <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" />
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="app-container">
+        <!-- الشريط العلوي -->
+        <header class="top-bar">
+            <div class="logo">MISSION PLANNER <span class="ar">مخطط المهمة</span></div>
+            <nav class="main-nav">
+                <button class="active">بيانات الرحلة</button>
+                <button>خطة المهمة</button>
+                <button>الإعدادات</button>
+                <button>التكوين</button>
+            </nav>
+            <div class="connection-status">
+                <span id="statusText">غير متصل</span>
+                <button id="connectBtn">اتصال</button>
+            </div>
+        </header>
+
+        <main class="workspace">
+            <!-- لوحة المعلومات الجانبية (HUD) -->
+            <aside class="sidebar">
+                <div class="hud-container">
+                    <canvas id="hudCanvas"></canvas>
+                    <div class="telemetry-grid">
+                        <div class="item"><span>الارتفاع:</span> <span id="altVal">0</span> م</div>
+                        <div class="item"><span>السرعة:</span> <span id="speedVal">0</span> م/ث</div>
+                        <div class="item"><span>البطارية:</span> <span id="battVal">100</span>%</div>
+                        <div class="item"><span>الأقمار:</span> <span id="gpsVal">0</span></div>
+                    </div>
+                </div>
+                <div class="actions">
+                    <button class="btn-arm" id="armBtn">تسليح (ARM)</button>
+                    <button class="btn-rtl" id="rtlBtn">عودة للمنزل (RTL)</button>
+                    <button class="btn-auto" id="autoBtn">تلقائي (AUTO)</button>
+                </div>
+                <div class="voice-feedback" id="voiceMsg">
+                    جاهز للإقلاع...
+                </div>
+            </aside>
+
+            <!-- الخريطة -->
+            <section id="map"></section>
+        </main>
+
+        <!-- شريط الرسائل السفلي -->
+        <footer class="message-bar">
+            <div id="logArea">سجل العمليات: مرحباً بك في نظام التحكم العربي...</div>
+        </footer>
+    </div>
+
+    <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,139 @@
+body, html {
+    margin: 0;
+    padding: 0;
+    height: 100%;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #2b2b2b;
+    color: white;
+    overflow: hidden;
+}
+
+.app-container {
+    display: flex;
+    flex-direction: column;
+    height: 100vh;
+}
+
+/* الشريط العلوي */
+.top-bar {
+    background-color: #1a1a1a;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 5px 15px;
+    border-bottom: 2px solid #444;
+}
+
+.logo {
+    font-weight: bold;
+    color: #e67e22;
+}
+
+.main-nav button {
+    background: none;
+    border: none;
+    color: #ccc;
+    padding: 10px 15px;
+    cursor: pointer;
+    font-size: 14px;
+}
+
+.main-nav button.active {
+    color: white;
+    border-bottom: 2px solid #e67e22;
+}
+
+.connection-status #connectBtn {
+    background-color: #c0392b;
+    color: white;
+    border: none;
+    padding: 5px 15px;
+    border-radius: 3px;
+    cursor: pointer;
+}
+
+/* مساحة العمل */
+.workspace {
+    display: flex;
+    flex: 1;
+}
+
+.sidebar {
+    width: 300px;
+    background-color: #333;
+    display: flex;
+    flex-direction: column;
+    border-left: 1px solid #444;
+}
+
+#map {
+    flex: 1;
+}
+
+/* الـ HUD */
+.hud-container {
+    padding: 10px;
+    background: #000;
+}
+
+#hudCanvas {
+    width: 100%;
+    height: 180px;
+    background: #002b36;
+    border: 1px solid #555;
+}
+
+.telemetry-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 5px;
+    margin-top: 10px;
+    font-size: 13px;
+}
+
+.item {
+    background: #444;
+    padding: 5px;
+    border-radius: 3px;
+}
+
+/* الأزرار */
+.actions {
+    padding: 10px;
+    display: grid;
+    gap: 10px;
+}
+
+.actions button {
+    padding: 10px;
+    border: none;
+    border-radius: 4px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.btn-arm { background-color: #27ae60; color: white; }
+.btn-rtl { background-color: #2980b9; color: white; }
+.btn-auto { background-color: #8e44ad; color: white; }
+
+.voice-feedback {
+    margin-top: auto;
+    padding: 15px;
+    background: #1a1a1a;
+    color: #00ff00;
+    font-style: italic;
+    border-top: 1px solid #444;
+    min-height: 50px;
+}
+
+/* شريط الرسائل السفلي */
+.message-bar {
+    height: 30px;
+    background: #1a1a1a;
+    font-size: 12px;
+    padding: 5px 15px;
+    border-top: 1px solid #444;
+    color: #aaa;
+}
+
+.ar { font-size: 12px; opacity: 0.8; }
